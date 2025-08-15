@@ -12,7 +12,7 @@ const app = express();
 
 const genAI = new GoogleGenerativeAI(process.env.API_KEY);
 
-const GEMINI_MODEL = 'gemini-1.5-flash';
+const GEMINI_MODEL = 'gemini-2.5-flash';
 
 app.use(cors());
 app.use(express.json());
